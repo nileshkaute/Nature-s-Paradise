@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Explorers | Discover Earth's Beauty</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script>
+    // Run this IMMEDIATELY before page renders
+    if (sessionStorage.getItem('hasVisited')) {
+      document.documentElement.style.setProperty('--curtain-display', 'none');
+    }
+  </script>
+  <style>
+  
+  </style>
+</head>
+
+<body>
+  <!-- Loading Curtain -->
+  <div class="curtain">
+    <div class="panel left"></div>
+    <div class="panel right"></div>
+    <div class="lock">🔒</div>
+  </div>
+
+  <!-- Navbar with Video -->
+  <!-- Add this right after the opening <body> tag -->
+  <button class="mobile-menu-toggle" aria-label="Menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <div class="leaf"></div>
+  <div class="leaf"></div>
+  <div class="leaf"></div>
+  <div class="leaf"></div>
+  <div class="leaf"></div>
+  <div class="leaf"></div>
+  <!-- Update your nav to include mobile-menu class -->
+
+  <nav>
+    <div class="logo">
+      <i class="fas fa-leaf"></i>
+      <span>Nature's Paradise</span>
+    </div>
+    <video autoplay muted loop id="navVideo">
+      <source src="img/hero.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <ul class="mobile-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#plants">Plants</a></li>
+      <li><a href="#awareness">Awareness</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Text -->
+  <div class="nav-text">
+
+    <h1>Embrace the Wilderness</h1>
+    <p>Step into a world of wonder, where every leaf and river tells a story</p>
+  </div>
+
+
+  <!-- Philosophy Section -->
+  <section class="philosophy">
+    <div class="content phil">
+      <h2 class="section-title">Our Connection With Nature</h2>
+      <p class="section-subtitle">"In every walk with nature one receives far more than he seeks." - John Muir</p>
+      <p style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+        We believe that understanding and appreciating nature is essential for our wellbeing and the health of our
+        planet.
+        Through education and awareness, we can foster a deeper connection with the natural world and inspire action to
+        protect it for future generations.
+      </p>
+    </div>
+  </section>
+
+  <!-- Plants Section -->
+  <section id="plants" class="plants-section">
+    <h2 class="section-title">Remarkable Plants</h2>
+    <p class="section-subtitle">Discover some of nature's most fascinating flora</p>
+
+    <div class="plant-cards">
+      <div class="plant-card">
+        <div class="plant-image">
+          <img src="img/desktop-wallpaper-venus-fly-trap-venus-flytrap.jpg" alt="Venus Flytrap">
+        </div>
+        <div class="plant-info">
+          <h3 class="plant-name">Venus Flytrap</h3>
+          <p class="plant-scientific">Dionaea muscipula</p>
+          <p class="plant-desc">
+            This carnivorous plant catches insects with specialized leaves that snap shut when trigger hairs are
+            touched.
+            Native to subtropical wetlands on the East Coast of the United States.
+          </p>
+        </div>
+      </div>
+
+      <div class="plant-card">x
+        <div class="plant-image">
+          <img src="img/baobab-7988800_1280.jpg" alt="Baobab Tree">
+        </div>
+        <div class="plant-info">
+          <h3 class="plant-name">Baobab Tree</h3>
+          <p class="plant-scientific">Adansonia</p>
+          <p class="plant-desc">
+            Known as the "Tree of Life," baobabs can live for thousands of years and store thousands of gallons of water
+            in their massive trunks. They're found in Madagascar, Africa, and Australia.
+          </p>
+        </div>
+      </div>
+
+      <div class="plant-card">
+        <div class="plant-image">
+          <img src="img/plant-that-stinks-like-death-corpse-flower.jpg" alt="Corpse Flower">
+        </div>
+        <div class="plant-info">
+          <h3 class="plant-name">Corpse Flower</h3>
+          <p class="plant-scientific">Amorphophallus titanum</p>
+          <p class="plant-desc">
+            This rare plant produces the largest unbranched inflorescence in the plant kingdom and emits a smell like
+            rotting flesh to attract pollinators. It blooms only once every 7-10 years.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awareness Section -->
+  <section id="awareness" class="awareness-section">
+    <h2 class="section-title">Environmental Awareness</h2>
+    <p class="section-subtitle">Learn how you can make a difference</p>
+
+    <div class="awareness-content">
+      <div class="awareness-card">
+        <h3>Climate Change</h3>
+        <p>
+          Our planet is warming at an unprecedented rate due to human activities. The consequences are already visible:
+        </p>
+        <ul>
+          <li>Rising global temperatures</li>
+          <li>Melting ice caps and glaciers</li>
+          <li>More frequent extreme weather events</li>
+          <li>Disruption of ecosystems</li>
+        </ul>
+        <a href="climate.html" class="cta-button">Learn How to Help</a>
+      </div>
+
+      <div class="awareness-card">
+        <h3>Biodiversity Loss</h3>
+        <p>
+          We're currently experiencing the sixth mass extinction, with species disappearing at 1,000 times the natural
+          rate.
+        </p>
+        <ul>
+          <li>Habitat destruction is the primary cause</li>
+          <li>Pollution and climate change accelerate the process</li>
+          <li>Each species plays a vital role in ecosystems</li>
+          <li>Protecting biodiversity protects our future</li>
+        </ul>
+        <a href="biodivercity.html" class="cta-button">Support Conservation</a>
+      </div>
+
+      <div class="awareness-card">
+        <h3>Sustainable Living</h3>
+        <p>
+          Small changes in our daily lives can collectively make a big difference:
+        </p>
+        <ul>
+          <li>Reduce, reuse, recycle</li>
+          <li>Choose sustainable products</li>
+          <li>Conserve water and energy</li>
+          <li>Support eco-friendly businesses</li>
+          <li>Plant native species</li>
+        </ul>
+        <a href="sustainable.html" class="cta-button">Get Tips</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <h2 class="section-title">Nature's Gallery</h2>
+    <p class="section-subtitle">Witness the breathtaking beauty of our planet</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="img/ancientforest.jpg" alt="Forest Landscape">
+        <div class="gallery-caption">
+          <h3>Ancient Forest</h3>
+          <p>Old-growth forests are vital carbon sinks and biodiversity hotspots</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/OceanImageBank_KurtArrigo_09.jpg" alt="Ocean Waves">
+        <div class="gallery-caption">
+          <h3>Ocean Wonders</h3>
+          <p>Our oceans produce 50% of Earth's oxygen and regulate climate</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/sky.webp" alt="Night Sky">
+        <div class="gallery-caption">
+          <h3>Starry Nights</h3>
+          <p>The night sky has guided travelers and inspired human imagination for centuries.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/snowypeeks.jpg" alt="Snowy Mountains">
+        <div class="gallery-caption">
+          <h3>Snowy Peaks</h3>
+          <p>Towering peaks capped with snow remind us of nature's power and serenity.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/bloomingfeild.jpg" alt="Blooming Flower Field">
+        <div class="gallery-caption">
+          <h3>Blooming Fields</h3>
+          <p>Endless fields of flowers bring color, fragrance, and life to our world.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="img/photo-real-as-mountain-majesty-majestic-peaks-painted-sunrise-hues-invite-adventure-nature_980716-107491.jpg"
+          alt="Mountain Range">
+        <div class="gallery-caption">
+          <h3>Majestic Peaks</h3>
+          <p>Mountains are water towers for billions of people downstream</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/desert.jpg" alt="Desert Sunset">
+        <div class="gallery-caption">
+          <h3>Desert Beauty</h3>
+          <p>Deserts cover about one-fifth of Earth's land surface</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/wildlife.jpg" alt="Wildlife">
+        <div class="gallery-caption">
+          <h3>Wildlife</h3>
+          <p>Protecting wildlife means protecting the ecosystems we all depend on</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="img/floral-diversity-wild-plants-around-world_1036998-3560.avif" alt="Spring Flowers">
+        <div class="gallery-caption">
+          <h3>Floral Diversity</h3>
+          <p>Flowering plants evolved about 140 million years ago</p>
+        </div>
+      </div>
+    </div>
+
+
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-content">
+
+      <h3> <i class="fas fa-leaf"></i> Nature's Paradise</h3>
+      <p>Dedicated to exploring, understanding, and protecting our natural world</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+
+      <p>Contact us: info@naturesparadise.com | (123) 456-7890</p>
+      <p>&copy; 2025 Nature's Paradise. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+<script src="menu.js"></script>
+
+</html>

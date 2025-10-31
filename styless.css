@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* Navbar */
+nav {
+  
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background-color: #1abc9c;
+
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: inline-block; 
+    
+   
+    background: linear-gradient(to right, rgb(19, 70, 19), rgb(43, 129, 43));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+ 
+    background-clip: text;
+    margin-top: 5px;
+}
+
+    .logo i {
+        margin-right: 10px;
+        color: green;
+    }
+nav ul {
+  margin-left: auto;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #1abc9c;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  nav ul li {
+    margin: 5px 0;
+  }
+}
+
+/* Header Section */
+header {
+  background-color: #1abc9c;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+header .cta-button {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #fff;
+  color: #1abc9c;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  border: 2px solid #fff;
+  transition: all 0.3s ease;
+}
+
+header .cta-button:hover {
+  background-color: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+
+/* Main Content */
+main {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+main section {
+  margin-bottom: 50px;
+}
+
+main h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #27ae60;
+}
+
+main ul li {
+  margin-bottom: 10px;
+}
+
+/* CTA Button in main content */
+main .cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #1abc9c;
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  border: 2px solid #1abc9c;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+main .cta-button:hover {
+  background-color: transparent;
+  color: #1abc9c;
+}
+
+/* Responsive Fonts */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  main h2 {
+    font-size: 1.5rem;
+  }
+}
